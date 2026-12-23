@@ -1,0 +1,584 @@
+{
+ "v": 1,
+ "site": {
+  "name": "Straverso",
+  "url": "https://www.straverso.com",
+  "analytics": true,
+  "title": {
+   "no": "Straverso – apper for små fagmiljøer",
+   "en": "Straverso – apps for small specialist communities"
+  },
+  "description": {
+   "no": "Vi utvikler apper og arbeidsverktøy for miljøer der standardløsninger ofte blir for enkle. Med dyp innsikt, AI og praktisk produktutvikling lager vi løsninger som er raskere å bruke og enkle å forstå.",
+   "en": "We develop apps and tools for environments where off-the-shelf solutions fall short. With deep insight, AI and practical product development we create solutions that are faster to use and easy to understand."
+  },
+  "ogImage": "/og-image.png",
+  "favicon": "/icon.svg",
+  "logo": {
+   "src": "/hero-s.svg",
+   "alt": {
+    "no": "Straverso logo",
+    "en": "Straverso logo"
+   },
+   "zoom": 1,
+   "x": 50,
+   "y": 50,
+   "ratio": "auto"
+  },
+  "langs": [
+   "no",
+   "en"
+  ]
+ },
+ "design": {
+  "preset": "kritt",
+  "colors": {
+   "bg": "#F0EDE8",
+   "surface": "#FFFFFF",
+   "text": "#0F0D26",
+   "text2": "#4A4480",
+   "accent": "#CC2020",
+   "accent2": "#8B85C1"
+  },
+  "bgMode": "solid",
+  "bgColor2": "#2B1F6E",
+  "bgAngle": 160,
+  "bgImage": null,
+  "bgOverlay": 55,
+  "fonts": {
+   "heading": "Playfair Display",
+   "body": "Inter"
+  },
+  "headingWeight": 500,
+  "bodyWeight": 300,
+  "baseSize": 16,
+  "headingScale": 100,
+  "headingTracking": -0.3,
+  "uppercaseLabels": true,
+  "containerWidth": 1160,
+  "sectionPad": 100,
+  "radius": 0,
+  "cardStyle": "outline",
+  "buttonStyle": "outline",
+  "header": {
+   "logoSide": "left",
+   "logoHeight": 42,
+   "wordmark": true,
+   "menuAlign": "end",
+   "langPos": "menu",
+   "sticky": true,
+   "blur": true
+  },
+  "hero": {
+   "spiralFront": "#BDB8E4",
+   "spiralBack": "#FF6B6B",
+   "spiralSpeed": 100,
+   "h1Scale": 100
+  },
+  "align": "left"
+ },
+ "menu": [
+  {
+   "id": "m1",
+   "label": {
+    "no": "Om oss",
+    "en": "About"
+   },
+   "to": "home#om-oss",
+   "visible": true
+  },
+  {
+   "id": "m2",
+   "label": {
+    "no": "Produkter",
+    "en": "Products"
+   },
+   "to": "home#produkter",
+   "visible": true
+  },
+  {
+   "id": "m3",
+   "label": {
+    "no": "Team",
+    "en": "Team"
+   },
+   "to": "home#team",
+   "visible": true
+  },
+  {
+   "id": "m4",
+   "label": {
+    "no": "Kontakt",
+    "en": "Contact"
+   },
+   "to": "home#kontakt",
+   "visible": true
+  }
+ ],
+ "pages": [
+  {
+   "id": "home",
+   "slug": "",
+   "visible": true,
+   "title": {
+    "no": "Forside",
+    "en": "Home"
+   },
+   "sections": [
+    {
+     "id": "hero",
+     "type": "hero",
+     "visible": true,
+     "anchor": "topp",
+     "eyebrow": {
+      "no": "Apper for små fagmiljøer",
+      "en": "Apps for small specialist communities"
+     },
+     "h1": {
+      "no": "Straverso",
+      "en": "Straverso"
+     },
+     "tagline": {
+      "no": "Apper for miljøene som standardløsningene glemmer.",
+      "en": "Apps for the communities that off-the-shelf software forgets."
+     },
+     "body": {
+      "no": "Vi er et lite selskap i Tønsberg. Vi lager apper for kor, hjemmebryggere, kollektivreisende og andre som trenger mer enn en generell app. Concertus, vårt første produkt, kan du bruke i nettleseren i dag.",
+      "en": "We are a small company in Tønsberg, Norway. We build apps for choirs, home brewers, public transport riders and others who need more than a general-purpose app. Concertus, our first product, works in your browser today."
+     },
+     "cta1": {
+      "label": {
+       "no": "Se produktene",
+       "en": "See the products"
+      },
+      "to": "home#produkter"
+     },
+     "cta2": {
+      "label": {
+       "no": "Skriv til oss",
+       "en": "Write to us"
+      },
+      "to": "home#kontakt"
+     },
+     "layout": "text-left",
+     "minHeight": 100,
+     "visual": "spiral",
+     "visualImage": null,
+     "visualMobile": false,
+     "bg": {
+      "mode": "bg"
+     },
+     "pad": {
+      "top": 120,
+      "bottom": 100
+     }
+    },
+    {
+     "id": "phil",
+     "type": "philosophy",
+     "visible": true,
+     "anchor": "om-oss",
+     "label": {
+      "no": "Slik jobber vi",
+      "en": "How we work"
+     },
+     "h2": {
+      "no": "Vi starter med arbeidsflyten, ikke teknologien.",
+      "en": "We start with the workflow, not the technology."
+     },
+     "p1": {
+      "no": "Et kor har ikke samme behov som en bedrift, og en hjemmebryggerlogg ligner ikke et prosjektverktøy. Derfor begynner vi hos dem som skal bruke appen, og bygger det de faktisk gjør hver uke. AI bruker vi der det sparer folk for arbeid, ikke for å ha det med.",
+      "en": "A choir does not have the same needs as a company, and a brewing log is not a project tool. So we begin with the people who will use the app, and build what they actually do every week. We use AI where it saves people work, not for show."
+     },
+     "italic": {
+      "no": "",
+      "en": ""
+     },
+     "pillars": [
+      {
+       "id": "pl1",
+       "n": "01",
+       "h": {
+        "no": "Fagets språk",
+        "en": "The craft’s own language"
+       },
+       "t": {
+        "no": "Concertus kan D.S. al coda, første og andre hus og stemmeledere. Appen bruker ordene sangerne bruker.",
+        "en": "Concertus knows D.S. al coda, first and second endings and section leaders. The app uses the words singers use."
+       }
+      },
+      {
+       "id": "pl2",
+       "n": "02",
+       "h": {
+        "no": "Virker der du er",
+        "en": "Works where you are"
+       },
+       "t": {
+        "no": "Sangene kan lastes ned på forhånd, så de spiller også i en kirke uten dekning.",
+        "en": "Songs can be downloaded in advance, so they play even in a church with no signal."
+       }
+      },
+      {
+       "id": "pl3",
+       "n": "03",
+       "h": {
+        "no": "Dataene er dine",
+        "en": "Your data is yours"
+       },
+       "t": {
+        "no": "I Concertus ligger data i EU, uten reklame og uten salg av opplysninger. Alt kan lastes ned som ZIP.",
+        "en": "In Concertus, data is stored in the EU, with no ads and no selling of information. Everything can be downloaded as a ZIP file."
+       }
+      }
+     ],
+     "bg": {
+      "mode": "surface"
+     },
+     "pad": {
+      "top": 130,
+      "bottom": 130
+     },
+     "numbered": false,
+     "gallery": [
+      {
+       "id": "g1",
+       "src": "/img/concertus-mobil-noterull.webp",
+       "alt": {
+        "no": "Concertus på iPhone: noterull med spor",
+        "en": "Concertus on iPhone: notes in a scroll with tracks"
+       },
+       "zoom": 1,
+       "x": 50,
+       "y": 50,
+       "ratio": "auto",
+       "fit": "contain",
+       "caption": {
+        "no": "Noterull med spor",
+        "en": "Notes in a scroll with tracks"
+       }
+      },
+      {
+       "id": "g2",
+       "src": "/img/concertus-mobil-prosjekter.webp",
+       "alt": {
+        "no": "Concertus på iPhone: prosjekter",
+        "en": "Concertus on iPhone: projects"
+       },
+       "zoom": 1,
+       "x": 50,
+       "y": 50,
+       "ratio": "auto",
+       "fit": "contain",
+       "caption": {
+        "no": "Prosjekter",
+        "en": "Projects"
+       }
+      },
+      {
+       "id": "g3",
+       "src": "/img/concertus-mobil-tavle.webp",
+       "alt": {
+        "no": "Concertus på iPhone: tavle for koret",
+        "en": "Concertus on iPhone: the choir's board"
+       },
+       "zoom": 1,
+       "x": 50,
+       "y": 50,
+       "ratio": "auto",
+       "fit": "contain",
+       "caption": {
+        "no": "Tavle for koret",
+        "en": "The choir's board"
+       }
+      },
+      {
+       "id": "g4",
+       "src": "/img/concertus-mobil-kalender.webp",
+       "alt": {
+        "no": "Concertus på iPhone: kalender",
+        "en": "Concertus on iPhone: calendar"
+       },
+       "zoom": 1,
+       "x": 50,
+       "y": 50,
+       "ratio": "auto",
+       "fit": "contain",
+       "caption": {
+        "no": "Kalender",
+        "en": "Calendar"
+       }
+      },
+      {
+       "id": "g5",
+       "src": "/img/concertus-mobil-noter.webp",
+       "alt": {
+        "no": "Concertus på iPhone: noter",
+        "en": "Concertus on iPhone: sheet music"
+       },
+       "zoom": 1,
+       "x": 50,
+       "y": 50,
+       "ratio": "auto",
+       "fit": "contain",
+       "caption": {
+        "no": "Noter",
+        "en": "Sheet music"
+       }
+      },
+      {
+       "id": "g6",
+       "src": "/img/concertus-mobil-pdf.webp",
+       "alt": {
+        "no": "Concertus på iPhone: pdf-visning",
+        "en": "Concertus on iPhone: pdf view"
+       },
+       "zoom": 1,
+       "x": 50,
+       "y": 50,
+       "ratio": "auto",
+       "fit": "contain",
+       "caption": {
+        "no": "PDF-visning",
+        "en": "PDF view"
+       }
+      }
+     ]
+    },
+    {
+     "id": "prod",
+     "type": "products",
+     "visible": true,
+     "anchor": "produkter",
+     "label": {
+      "no": "Produkter",
+      "en": "Products"
+     },
+     "h2": {
+      "no": "Fem apper, én i bruk",
+      "en": "Five apps, one in use"
+     },
+     "sub": {
+      "no": "Concertus er åpen i nettleseren. De andre er under arbeid.",
+      "en": "Concertus is open in the browser. The others are in progress."
+     },
+     "items": [
+      {
+       "id": "c1",
+       "name": "Concertus",
+       "cat": {
+        "no": "Musikk",
+        "en": "Music"
+       },
+       "status": "live",
+       "url": "https://concertus.app",
+       "logo": {
+        "src": "/concertus-mark.svg",
+        "alt": {
+         "no": "Concertus",
+         "en": "Concertus"
+        },
+        "zoom": 1,
+        "x": 50,
+        "y": 50,
+        "ratio": "auto"
+       },
+       "desc": {
+        "no": "Kor og ensembler øver stemmen sin med noter og tekst som følger musikken. Styret slipper regneark og chattegrupper. Prøv gratis i 30 dager i nettleseren. Apper for iPhone og Android kommer.",
+        "en": "Choirs and ensembles practise their own part with notation and lyrics that follow the music. Boards can drop the spreadsheets and chat groups. Try it free for 30 days in the browser. iPhone and Android apps are coming."
+       }
+      },
+      {
+       "id": "c2",
+       "name": "Omnibus",
+       "cat": {
+        "no": "Transport",
+        "en": "Transport"
+       },
+       "status": "none",
+       "url": "",
+       "logo": null,
+       "desc": {
+        "no": "Avgangstider i sanntid for kollektivtrafikken i Norge, også som widget på hjemskjermen.",
+        "en": "Real-time departures for public transport in Norway, also as a home screen widget."
+       }
+      },
+      {
+       "id": "c3",
+       "name": "SmartDash",
+       "cat": {
+        "no": "Smart hjem",
+        "en": "Smart home"
+       },
+       "status": "none",
+       "url": "",
+       "logo": null,
+       "desc": {
+        "no": "Ett dashboard for smarthjemmet, med enheter og rom fra Home Assistant, Homey og HomeKit.",
+        "en": "One dashboard for your smart home, with devices and rooms from Home Assistant, Homey and HomeKit."
+       }
+      },
+      {
+       "id": "c4",
+       "name": "HomeTap",
+       "cat": {
+        "no": "Mat & drikke",
+        "en": "Food & drink"
+       },
+       "status": "none",
+       "url": "",
+       "logo": null,
+       "desc": {
+        "no": "For hjemmebryggere: oppskrifter, batcher, fat og flasker, og hvor alt står.",
+        "en": "For home brewers: recipes, batches, barrels and bottles, and where everything is stored."
+       }
+      },
+      {
+       "id": "c5",
+       "name": "Cally",
+       "cat": {
+        "no": "Produktivitet",
+        "en": "Productivity"
+       },
+       "status": "none",
+       "url": "",
+       "logo": null,
+       "desc": {
+        "no": "Kalenderassistent som foreslår tidsblokker ut fra oppgavene dine og hvor mye tid du har.",
+        "en": "A calendar assistant that suggests time blocks based on your tasks and how much time you have."
+       }
+      }
+     ],
+     "columns": "auto",
+     "bg": {
+      "mode": "bg"
+     },
+     "pad": {
+      "top": 130,
+      "bottom": 130
+     }
+    },
+    {
+     "id": "team",
+     "type": "people",
+     "visible": true,
+     "anchor": "team",
+     "label": {
+      "no": "Hvem vi er",
+      "en": "Who we are"
+     },
+     "h2": {
+      "no": "To partnere.",
+      "en": "Two partners."
+     },
+     "items": [
+      {
+       "id": "m1",
+       "name": "Jo Henning Kolstad",
+       "role": {
+        "no": "Partner, marked og salg",
+        "en": "Partner, marketing and sales"
+       },
+       "initials": "JK",
+       "photo": null,
+       "bio": {
+        "no": "Jobber med salg, markedsføring og hvordan produktene når brukerne.",
+        "en": "Works on sales, marketing and how the products reach their users."
+       }
+      },
+      {
+       "id": "m2",
+       "name": "Paal Aamaas",
+       "role": {
+        "no": "Partner, utvikling",
+        "en": "Partner, development"
+       },
+       "initials": "PA",
+       "photo": null,
+       "bio": {
+        "no": "Fullstack-utvikler. Har ansvar for teknisk arkitektur og for å bygge appene.",
+        "en": "Full-stack developer. Responsible for the technical architecture and for building the apps."
+       }
+      }
+     ],
+     "bg": {
+      "mode": "surface"
+     },
+     "pad": {
+      "top": 130,
+      "bottom": 130
+     }
+    },
+    {
+     "id": "contact",
+     "type": "contact",
+     "visible": true,
+     "anchor": "kontakt",
+     "label": {
+      "no": "Kontakt",
+      "en": "Contact"
+     },
+     "h2": {
+      "no": "Skriv til oss",
+      "en": "Write to us"
+     },
+     "body": {
+      "no": "Bruker du Concertus i koret ditt, eller har du et fagmiljø der dagens verktøy ikke strekker til? Send oss en e-post og fortell hva som mangler.",
+      "en": "Do you use Concertus in your choir, or work in a field where today’s tools fall short? Email us and tell us what is missing."
+     },
+     "cta": {
+      "no": "Send e-post",
+      "en": "Send an email"
+     },
+     "email": "post@straverso.com",
+     "bg": {
+      "mode": "bg"
+     },
+     "pad": {
+      "top": 160,
+      "bottom": 160
+     }
+    }
+   ]
+  }
+ ],
+ "articles": [],
+ "footer": {
+  "text": {
+   "no": "© 2026 Straverso AS · Tønsberg, Norge · Alle rettigheter reservert · Org.nr: 937 560 834 · D-U-N-S: 348438692",
+   "en": "© 2026 Straverso AS · Tønsberg, Norway · All rights reserved · Org.no: 937 560 834 · D-U-N-S: 348438692"
+  },
+  "links": [],
+  "bg": {
+   "mode": "bg"
+  }
+ },
+ "ui": {
+  "articlesLabel": {
+   "no": "Nyheter",
+   "en": "News"
+  },
+  "readMore": {
+   "no": "Les mer",
+   "en": "Read more"
+  },
+  "back": {
+   "no": "← Tilbake",
+   "en": "← Back"
+  },
+  "statusLabels": {
+   "live": {
+    "no": "Live",
+    "en": "Live"
+   },
+   "soon": {
+    "no": "Kommer snart",
+    "en": "Coming soon"
+   },
+   "dev": {
+    "no": "I utvikling",
+    "en": "In development"
+   }
+  }
+ }
+}
