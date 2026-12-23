@@ -21,29 +21,34 @@
       renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
       const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(32, 1, 0.1, 100);
       camera.position.set(0, 0, 6);
-      const pos = [], nor = [], idx = [];
+      /* Jevnt tykk flate: ytre lag (forside), indre lag (bakside) og to kantlister, alle med radius ± ET. */
+      const rows = [];
       for (let i = 0; i <= SEGS; i++) {
-        const u = i / SEGS, a = -u * TURNS * Math.PI * 2, y = (u - 0.5) * HEIGHT, x = Math.cos(a) * RADIUS, z = Math.sin(a) * RADIUS;
-        let hw = RW * 0.5; const ez = 0.04;
+        const u = i / SEGS, a = -u * TURNS * Math.PI * 2, y = (u - 0.5) * HEIGHT; let hw = RW * 0.5;
+        const ez = 0.04;
         if (u < ez) { const t = u / ez; hw *= Math.sqrt(1 - (1 - t) * (1 - t)); } else if (u > 1 - ez) { const t = (1 - u) / ez; hw *= Math.sqrt(1 - (1 - t) * (1 - t)); }
-        pos.push(x, y + hw, z, x, y - hw, z); nor.push(Math.cos(a), 0, Math.sin(a), Math.cos(a), 0, Math.sin(a));
+        rows.push({ c: Math.cos(a), s: Math.sin(a), y, hw });
       }
-      for (let i = 0; i < SEGS; i++) { const a = i * 2, b = a + 1, c = a + 2, d = a + 3; idx.push(a, b, c, b, d, c); }
-      const geo = new THREE.BufferGeometry();
-      geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3)); geo.setIndex(idx);
-      const mF = new THREE.MeshStandardMaterial({ color: front, roughness: 0.25, metalness: 0.08, side: THREE.FrontSide });
-      const mB = new THREE.MeshStandardMaterial({ color: back, roughness: 0.25, metalness: 0.08, side: THREE.BackSide });
-      const group = new THREE.Group(); group.add(new THREE.Mesh(geo, mF)); group.add(new THREE.Mesh(geo, mB));
-      [0, 1].forEach((e) => {
-        const ep = [], en = [], ei = [];
-        for (let i = 0; i <= SEGS; i++) {
-          const vi = i * 2 + e, px = pos[vi * 3], py = pos[vi * 3 + 1], pz = pos[vi * 3 + 2], nx = nor[vi * 3], nz = nor[vi * 3 + 2];
-          ep.push(px + nx * ET, py, pz + nz * ET, px - nx * ET, py, pz - nz * ET); const ny = e === 0 ? 1 : -1; en.push(0, ny, 0, 0, ny, 0);
-        }
-        for (let i = 0; i < SEGS; i++) { const a = i * 2, b = a + 1, c = a + 2, d = a + 3; ei.push(a, c, b, b, c, d); }
-        const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(ep, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(en, 3)); g.setIndex(ei);
-        group.add(new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: 0x9b95cc, roughness: 0.3, metalness: 0.1, side: THREE.DoubleSide })));
-      });
+      const strip = (pt, nm, flip) => {
+        const pos = [], nor = [], idx = [];
+        rows.forEach((r, i) => { const [p0, p1] = pt(r), n = nm(r); pos.push(...p0, ...p1); nor.push(...n, ...n); });
+        for (let i = 0; i < SEGS; i++) { const a = i * 2, b = a + 1, c = a + 2, d = a + 3; if (flip) idx.push(a, c, b, b, c, d); else idx.push(a, b, c, b, d, c); }
+        const g = new THREE.BufferGeometry();
+        g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3)); g.setIndex(idx);
+        return g;
+      };
+      const R1 = RADIUS + ET, R0 = RADIUS - ET;
+      const outer = strip((r) => [[r.c * R1, r.y + r.hw, r.s * R1], [r.c * R1, r.y - r.hw, r.s * R1]], (r) => [r.c, 0, r.s], false);
+      const inner = strip((r) => [[r.c * R0, r.y + r.hw, r.s * R0], [r.c * R0, r.y - r.hw, r.s * R0]], (r) => [-r.c, 0, -r.s], true);
+      const top = strip((r) => [[r.c * R1, r.y + r.hw, r.s * R1], [r.c * R0, r.y + r.hw, r.s * R0]], () => [0, 1, 0], true);
+      const bot = strip((r) => [[r.c * R1, r.y - r.hw, r.s * R1], [r.c * R0, r.y - r.hw, r.s * R0]], () => [0, -1, 0], false);
+      const mat = (color) => new THREE.MeshStandardMaterial({ color, roughness: 0.25, metalness: 0.08, side: THREE.DoubleSide });
+      const group = new THREE.Group();
+      const mF = mat(front), mB = mat(back);
+      group.add(new THREE.Mesh(outer, mF)); group.add(new THREE.Mesh(inner, mB));
+      /* Kantlistene lyser svakt selv, så undersiden aldri blir svart. */
+      const edgeMat = new THREE.MeshStandardMaterial({ color: 0xb4aedf, emissive: 0x6f69a8, emissiveIntensity: 0.6, roughness: 0.3, metalness: 0.05, side: THREE.DoubleSide });
+      group.add(new THREE.Mesh(top, edgeMat)); group.add(new THREE.Mesh(bot, edgeMat));
       group.rotation.y = -2.78; scene.add(group);
       scene.add(new THREE.AmbientLight(0x404060, 0.4));
       const k = new THREE.DirectionalLight(0xffffff, 0.85); k.position.set(3, 3, 6); scene.add(k);
