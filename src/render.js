@@ -633,7 +633,8 @@ ${bg}color:var(--sv-text);font-family:var(--sv-bf);font-weight:${bw};font-size:$
 @container sv (min-width:700px){.sv-gal-slide{flex-basis:calc((100% - 16px*(min(var(--pv),2) - 1))/min(var(--pv),2))}}
 @container sv (min-width:1040px){.sv-gal-slide{flex-basis:calc((100% - 16px*(var(--pv) - 1))/var(--pv))}}
 .sv-gal[data-mode=full] .sv-gal-slide{flex:0 0 100%}
-.sv-gal[data-mode=max] .sv-gal-slide{flex:0 0 min(100%,var(--gw))}
+.sv-gal[data-mode=max] .sv-gal-slide{flex:0 0 100%}
+@container sv (min-width:700px){.sv-gal[data-mode=max] .sv-gal-slide{flex:0 0 min(100%,var(--gw))}}
 .sv-gal-auto:not(.sv-img-empty){aspect-ratio:auto!important}
 .sv-gal-auto:not(.sv-img-empty) img{height:auto;object-fit:initial}
 .sv-gal-img.sv-img-empty{aspect-ratio:4/3}

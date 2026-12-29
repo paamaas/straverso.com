@@ -243,10 +243,10 @@
      "gallery": [
       {
        "id": "g1",
-       "src": "/img/concertus-mobil-noterull.webp",
+       "src": "/img/concertus-ny-noterull-full.webp",
        "alt": {
-        "no": "Concertus på iPhone: noterull med spor",
-        "en": "Concertus on iPhone: notes in a scroll with tracks"
+        "no": "Concertus på iPhone: noter i fullskjerm",
+        "en": "Concertus on iPhone: sheet music in full screen"
        },
        "zoom": 1,
        "x": 50,
@@ -254,16 +254,16 @@
        "ratio": "auto",
        "fit": "contain",
        "caption": {
-        "no": "Noterull med spor",
-        "en": "Notes in a scroll with tracks"
+        "no": "Noter i fullskjerm",
+        "en": "Sheet music in full screen"
        }
       },
       {
        "id": "g2",
-       "src": "/img/concertus-mobil-prosjekter.webp",
+       "src": "/img/concertus-ny-gruppe-ov.webp",
        "alt": {
-        "no": "Concertus på iPhone: prosjekter",
-        "en": "Concertus on iPhone: projects"
+        "no": "Concertus på iPhone: øving i gruppa",
+        "en": "Concertus on iPhone: practice in the group"
        },
        "zoom": 1,
        "x": 50,
@@ -271,16 +271,16 @@
        "ratio": "auto",
        "fit": "contain",
        "caption": {
-        "no": "Prosjekter",
-        "en": "Projects"
+        "no": "Øving i gruppa",
+        "en": "Practice in the group"
        }
       },
       {
        "id": "g3",
-       "src": "/img/concertus-mobil-tavle.webp",
+       "src": "/img/concertus-ny-tavle.webp",
        "alt": {
-        "no": "Concertus på iPhone: tavle for koret",
-        "en": "Concertus on iPhone: the choir's board"
+        "no": "Concertus på iPhone: tavlen",
+        "en": "Concertus on iPhone: the board"
        },
        "zoom": 1,
        "x": 50,
@@ -288,13 +288,30 @@
        "ratio": "auto",
        "fit": "contain",
        "caption": {
-        "no": "Tavle for koret",
-        "en": "The choir's board"
+        "no": "Tavlen",
+        "en": "The board"
        }
       },
       {
        "id": "g4",
-       "src": "/img/concertus-mobil-kalender.webp",
+       "src": "/img/concertus-ny-pdf.webp",
+       "alt": {
+        "no": "Concertus på iPhone: pdf-noter",
+        "en": "Concertus on iPhone: pdf scores"
+       },
+       "zoom": 1,
+       "x": 50,
+       "y": 50,
+       "ratio": "auto",
+       "fit": "contain",
+       "caption": {
+        "no": "PDF-noter",
+        "en": "PDF scores"
+       }
+      },
+      {
+       "id": "g5",
+       "src": "/img/concertus-ny-kalender.webp",
        "alt": {
         "no": "Concertus på iPhone: kalender",
         "en": "Concertus on iPhone: calendar"
@@ -310,28 +327,11 @@
        }
       },
       {
-       "id": "g5",
-       "src": "/img/concertus-mobil-noter.webp",
-       "alt": {
-        "no": "Concertus på iPhone: noter",
-        "en": "Concertus on iPhone: sheet music"
-       },
-       "zoom": 1,
-       "x": 50,
-       "y": 50,
-       "ratio": "auto",
-       "fit": "contain",
-       "caption": {
-        "no": "Noter",
-        "en": "Sheet music"
-       }
-      },
-      {
        "id": "g6",
-       "src": "/img/concertus-mobil-pdf.webp",
+       "src": "/img/concertus-ny-rull.webp",
        "alt": {
-        "no": "Concertus på iPhone: pdf-visning",
-        "en": "Concertus on iPhone: pdf view"
+        "no": "Concertus på iPhone: noterull med spor",
+        "en": "Concertus on iPhone: scroll view with tracks"
        },
        "zoom": 1,
        "x": 50,
@@ -339,11 +339,13 @@
        "ratio": "auto",
        "fit": "contain",
        "caption": {
-        "no": "PDF-visning",
-        "en": "PDF view"
+        "no": "Noterull med spor",
+        "en": "Scroll view with tracks"
        }
       }
-     ]
+     ],
+     "galMode": "max",
+     "galMax": 280
     },
     {
      "id": "prod",
